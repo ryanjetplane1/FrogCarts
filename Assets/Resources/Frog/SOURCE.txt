@@ -1,0 +1,7 @@
+Frog by Quaternius
+Source: https://poly.pizza/m/37wofOCOzG
+Creator: https://quaternius.com/
+License listed by the source: CC0 / Public Domain
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+The user supplied Frog.fbx. This imported copy keeps the source rig and its 14 animation clips. Root project copy retained unchanged.
