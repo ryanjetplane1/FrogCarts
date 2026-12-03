@@ -8,7 +8,7 @@ The Unity project source is included in this repository. Open this directory in 
 
 Project ZIP (Google Drive mirror): https://drive.google.com/file/d/1WvUrRgTqFZDshb9gCLFJrw843ZOGWkF4/view?usp=sharing
 </br>
-CAD files can be found in the in-game assets, aside from the shopping cart, which was modeled in Fusion 360.
+Most CAD files are modified meshes from the Kenny asset pack, except for the shopping cart, which was fully modeled in Fusion 360.
 
 
 Credit:
